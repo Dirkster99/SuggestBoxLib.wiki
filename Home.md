@@ -36,7 +36,7 @@ The SuggestBox control supports the following API to support viewmodel binding a
 |                                  |   |
 | `Thickness` PopupBorderThickness |  Gets/sets the `Thickness` of the border in the popup of the suggestion box. |
 
-##Events
+## Events
 | Dependency Property                                                        | Description |
 | -------------------------------------------------------------------------- | ------------- |
 | `event RoutedEventHandler ValueChanged`                                    | Gets/sets a routed event handler that is invoked whenever the value of the Textbox.TextProperty of this textbox derived control has changed. |
