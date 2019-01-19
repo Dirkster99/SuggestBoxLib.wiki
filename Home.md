@@ -22,16 +22,24 @@ The SuggestBox control supports the following API to support viewmodel binding a
 |                                  |   |
 | `bool` IsPopupOpened             |  Gets/sets whether the Popup portion of the control is currently open or not. |
 |                                  |   |
+| `IEnumerable` ItemsSource        |  Gets/sets an `IEnumerable` ItemsSource for the list of objects that pops up when the user has entered some text.  Ideally, this should be an `ObservableCollection&lt;T&gt;` since the control with look for the `INotifyCollectionChanged` event in order to listen for this type of event.|
+|                                  |   |
+| `DataTemplate` ItemTemplate      |  Gets/sets the ItemTemplate for the ListBox portion of the suggestion popup. |
+|                                  |   |
 | `string` DisplayMemberPath       |  Gets/sets the DisplayMemberPath for the ListBox portion of the suggestion popup. |
 |                                  |   |
 | `string` SelectedValuePath       |  Gets/sets the SelectedValuePath for the ListBox portion of the suggestion popup. |
 |                                  |   |
-| `DataTemplate` ItemTemplate      |  Gets/sets the ItemTemplate for the ListBox portion of the suggestion popup. |
+| `bool` IsDeferredScrolling       |  Gets/sets whether the scrollbar `ListBox` inside the suggestions PopUp control is directly linked to scrolling the content or not (is deferred).  This property is handled by the control itself and should not be used via binding. |
 |                                  |   |
 | `Brush` PopupBorderBrush         |  Gets/sets the `Brush` of the border in the popup of the suggestion box. |
 |                                  |   |
-| `Thickness` PopupBorderThickness |  Gets/sets the <see cref="Thickness"/> of the border in the popup of the suggestion box. |
-|                                  |   |
-| `IEnumerable` ItemsSource        |  Gets/sets an `IEnumerable` ItemsSource for the list of objects that pops up when the user has entered some text.  Ideally, this should be an `ObservableCollection&lt;T&gt;` since the control with look for the `INotifyCollectionChanged` event in order to listen for this type of event.|
-|                                  |   |
-| `bool` IsDeferredScrolling       |  Gets/sets whether the scrollbar `ListBox` inside the suggestions PopUp control is directly linked to scrolling the content or not (is deferred).  This property is handled by the control itself and should not be used via binding. |
+| `Thickness` PopupBorderThickness |  Gets/sets the `Thickness` of the border in the popup of the suggestion box. |
+
+##Events
+| Dependency Property                                                        | Description |
+| -------------------------------------------------------------------------- | ------------- |
+| `event RoutedEventHandler ValueChanged`                                    | Gets/sets a routed event handler that is invoked whenever the value of the Textbox.TextProperty of this textbox derived control has changed. |
+|                                                                            |   |
+| `event EventHandler&lt;NextTargetLocationArgs&gt;` NewLocationRequestEvent | Implements a location changed event, which is raised when the user types a certain key gesture (Enter == OK, Escape == Cancel) to inform the client application that another location change request is available. |
+
