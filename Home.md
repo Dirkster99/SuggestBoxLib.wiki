@@ -9,9 +9,9 @@ The SuggestBox control supports the following API to support viewmodel binding a
 |                                  |   |
 | `bool` IsHintVisible             |  Gets/sets whether Watermark in the textbox portion of suggestion box is currently visible or not. |
 |                                  |   |
-| `ValidationRule` PathValidation  |  Gets/sets a `ValidationRule` that must be present to show a validation error (red rectangle around textbox) if user entered invalid data. |
+| `bool` ValidText                 |  Gets/sets whether the current text should be marked as invalid (control shows a red rectangle around the textbox portion) or not. |
 |                                  |   |
-| `bool` ValidText                 |  Gets/sets whether the current text should be marked as invalid (control shows a red rectangle around the textbox portion or not). |
+| `ValidationRule` PathValidation  |  Gets/sets a `ValidationRule` that must be present to show a validation error (red rectangle around textbox) if user entered invalid data. |
 |                                  |   |
 
 
