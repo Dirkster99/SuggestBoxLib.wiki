@@ -22,7 +22,7 @@ The SuggestBox control supports the following API to support viewmodel binding a
 |                                  |   |
 | `bool` IsPopupOpened             |  Gets/sets whether the Popup portion of the control is currently open or not. |
 |                                  |   |
-| `IEnumerable` ItemsSource        |  Gets/sets an `IEnumerable` ItemsSource for the list of objects that pops up when the user has entered some text.  Ideally, this should be an `ObservableCollection&lt;T&gt;` since the control with look for the `INotifyCollectionChanged` event in order to listen for this type of event.|
+| `IEnumerable` ItemsSource        |  Gets/sets an `IEnumerable` ItemsSource for the list of objects that pops up when the user has entered some text.  Ideally, this should be an `ObservableCollection<T>` since the control with look for the `INotifyCollectionChanged` event in order to listen for this type of event.|
 |                                  |   |
 | `DataTemplate` ItemTemplate      |  Gets/sets the ItemTemplate for the ListBox portion of the suggestion popup. |
 |                                  |   |
