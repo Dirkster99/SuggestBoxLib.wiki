@@ -39,7 +39,7 @@ The SuggestBox control supports the following API to support viewmodel binding a
 ## Events
 | Event                                                                      | Description |
 | -------------------------------------------------------------------------- | ------------- |
-| `event RoutedEventHandler ValueChanged`                                    | Gets/sets a routed event handler that is invoked whenever the value of the Textbox.TextProperty of this textbox derived control has changed. |
+| `event RoutedEventHandler` ValueChanged                                    | Gets/sets a routed event handler that is invoked whenever the value of the Textbox.TextProperty of this textbox derived control has changed. |
 |                                                                            |   |
-| `event EventHandler&lt;NextTargetLocationArgs&gt;` NewLocationRequestEvent | Implements a location changed event, which is raised when the user types a certain key gesture (Enter == OK, Escape == Cancel) to inform the client application that another location change request is available. |
+| `event EventHandler<NextTargetLocationArgs>` NewLocationRequestEvent | Implements a location changed event, which is raised when the user types a certain key gesture (Enter == OK, Escape == Cancel) to inform the client application that another location change request is available. |
 
