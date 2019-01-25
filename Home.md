@@ -5,7 +5,7 @@ The SuggestBox control supports the following API to support viewmodel binding a
 | -------------------------------- | ------------- |
 | `ICommand`TextChangedCommand     |  Gets/sets a command that should be executed whenever the text in the textbox portion of this control has changed. |
 |                                  |   |
-| `string` Hint                    |  Gets/sets a Watermark Hint that is shown if the user has not typed anything, yet, and if `IsHintVisible` is consfigured accordingly. |
+| `string` Hint                    |  Gets/sets a Watermark Hint that is shown if the user has not typed anything, yet, and if `IsHintVisible` is configured accordingly. |
 |                                  |   |
 | `bool` IsHintVisible             |  Gets/sets whether Watermark in the textbox portion of suggestion box is currently visible or not. |
 |                                  |   |
