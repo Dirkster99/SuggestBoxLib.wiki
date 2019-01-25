@@ -11,7 +11,7 @@ The SuggestBox control supports the following API to support viewmodel binding a
 |                                  |   |
 | `bool` ValidText                 |  Gets/sets whether the current text should be marked as invalid (control shows a red rectangle around the textbox portion) or not. |
 |                                  |   |
-| `ValidationRule` PathValidation  |  Gets/sets a `ValidationRule` that must be present to show a validation error (red rectangle around textbox) if user entered invalid data. |
+| `ValidationRule` PathValidation  |  Gets/sets a `ValidationRule` that must be present to show a validation error (red rectangle around textbox) if user entered invalid data (The property has a default validation rule set)|
 |                                  |   |
 
 
